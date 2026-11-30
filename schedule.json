@@ -1,4 +1,10 @@
 {
-  "events": [],
-  "updated": "2026-11-23T12:00:15Z"
+  "events": [
+    {
+      "title": "UFC Fight Night: Adesanya vs. Magomedov",
+      "start_utc": "2026-12-05T15:00:00Z",
+      "url": "https://www.tapology.com/fightcenter/events/148816-ufc-fight-night"
+    }
+  ],
+  "updated": "2026-11-30T12:00:30Z"
 }
