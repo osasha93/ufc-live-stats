@@ -14,10 +14,10 @@ on:
         default: ""
   schedule:
     # BEGIN AUTO (tapology-bot)
-    - cron: '3 15 5 12 *'   # UFC Fight Night: Adesanya vs. Magomedov — старт
-    - cron: '13 15 5 12 *'   # UFC Fight Night: Adesanya vs. Magomedov — повтор +13 мин
-    - cron: '33 15 5 12 *'   # UFC Fight Night: Adesanya vs. Magomedov — повтор +33 мин
-    - cron: '3 16 5 12 *'   # UFC Fight Night: Adesanya vs. Magomedov — повтор +63 мин
+    - cron: '3 22 12 12 *'   # UFC 335: Oliveira vs. Lopes — старт
+    - cron: '13 22 12 12 *'   # UFC 335: Oliveira vs. Lopes — повтор +13 мин
+    - cron: '33 22 12 12 *'   # UFC 335: Oliveira vs. Lopes — повтор +33 мин
+    - cron: '3 23 12 12 *'   # UFC 335: Oliveira vs. Lopes — повтор +63 мин
     # END AUTO
 
 concurrency:
