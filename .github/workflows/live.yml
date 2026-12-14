@@ -14,10 +14,7 @@ on:
         default: ""
   schedule:
     # BEGIN AUTO (tapology-bot)
-    - cron: '3 22 12 12 *'   # UFC 335: Oliveira vs. Lopes — старт
-    - cron: '13 22 12 12 *'   # UFC 335: Oliveira vs. Lopes — повтор +13 мин
-    - cron: '33 22 12 12 *'   # UFC 335: Oliveira vs. Lopes — повтор +33 мин
-    - cron: '3 23 12 12 *'   # UFC 335: Oliveira vs. Lopes — повтор +63 мин
+    - cron: '0 0 1 1 *'   # заглушка: турниров в schedule.json нет
     # END AUTO
 
 concurrency:
